@@ -1,0 +1,4 @@
+location_type,policy_count,total_premium,total_actual_loss,total_profit,avg_premium,avg_actual_loss,avg_profit,total_claims,loss_ratio,claim_rate
+rural,1969,1472938.18,15915208.86,-14442270.68,748.06,8082.89,-7334.83,1502,10.8051,0.7628
+suburban,3948,3238536.69,36770279.02,-33531742.33,820.3,9313.65,-8493.35,3339,11.354,0.8457
+urban,4083,5143979.35,65078513.44,-59934534.09,1259.85,15938.9,-14679.04,5268,12.6514,1.2902
